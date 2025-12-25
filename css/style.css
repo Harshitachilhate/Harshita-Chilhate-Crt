@@ -96,3 +96,20 @@ body {
 html {
     scroll-behavior: smooth;
 }
+
+/* Small visual tweaks */
+.hero-section {
+    padding: 3rem 0;
+}
+
+.btn-dark {
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.2s;
+}
+
+.btn-dark:hover {
+    background-color: #0d0d0d;
+}
+
+footer.bg-black small.text-secondary {
+    color: #ced4da;
+}
